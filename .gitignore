@@ -1,0 +1,13 @@
+# 输出目录
+output/
+
+# 临时文件
+*.pyc
+__pycache__/
+.DS_Store
+
+# Cookies（敏感信息）
+assets/cookies/
+
+# 环境变量
+.env
